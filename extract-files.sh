@@ -117,7 +117,7 @@ fsck.erofs --extract="$out" $(get_path system_dlkm.img)
 echo "Done. Extracting the system dlkm"
 
 echo "Copying all system dlkm modules"
-cp -r $out/lib/modules/6.6* ./modules/system_dlkm/
+cp -r $out/lib/modules/ ./modules/system_dlkm/
 
 # Extract DTBO and DTBs
 echo "Extracting DTBO and DTBs"
