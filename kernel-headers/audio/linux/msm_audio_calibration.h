@@ -1,6 +1,3 @@
-/* SPDX-License-Identifier: GPL-2.0-only WITH Linux-syscall-note */
-/* Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved. */
-
 #ifndef _MSM_AUDIO_CALIBRATION_H
 #define _MSM_AUDIO_CALIBRATION_H
 
